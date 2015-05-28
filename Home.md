@@ -1,1 +1,2 @@
-Welcome to the python_study wiki!
+Macros in Python: quasiquotes, case classes, LINQ and more!
+[macropy](https://github.com/lihaoyi/macropy)

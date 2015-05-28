@@ -1,5 +1,5 @@
 ### 4.16 Replacing Infinite while Loops with an Iterator
-```
+```python
 CHUNKSIZE = 8192
 def reader(s):
   while True:

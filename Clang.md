@@ -12,3 +12,5 @@
 
 
 [Parsing C++ in Python with Clang](http://eli.thegreenplace.net/2011/07/03/parsing-c-in-python-with-clang)
+
+[Clang/LLVM download](http://llvm.org/releases/download.html)

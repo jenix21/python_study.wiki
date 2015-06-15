@@ -1,14 +1,15 @@
 ### Pyenv
+설치
 ```
-// 설치
 $> git clone https://github.com/yyuu/pyenv.git ~/.pyenv
 ```
+`.zshrc` 추가
 ```
-// .zshrc 추가
 export PYENV_ROOT="$HOME/.pyenv"
 export PATH="$PYENV_ROOT/bin:$PATH"
 eval "$(pyenv init -)"
 ```
+python 설치 및 활성화
 ```
 $ pyenv install 3.4.3
 $ pyenv global 3.4.3

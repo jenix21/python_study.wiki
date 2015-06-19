@@ -19,3 +19,5 @@ $ pyenv global 3.4.3
 [Macros in Python](https://github.com/lihaoyi/macropy): quasiquotes, case classes, LINQ and more!
 
 [PyFormat](http://pyformat.info/)
+
+[Let’s Build A Simple Interpreter. Part 1.](http://ruslanspivak.com/lsbasi-part1/)

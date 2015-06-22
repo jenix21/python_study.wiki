@@ -26,22 +26,19 @@ Modules/ # 모듈 (C 구현)
 ```
 ~/test [ python2.7 -m dis test.py  
 # 줄        # 줄에 포함된 바이트 코드                                                                ] 
-  1           0 LOAD_CONST               0 (1)
-              3 STORE_NAME               0 (x)
-
-  2           6 LOAD_CONST               1 (2)
-              9 STORE_NAME               1 (y)
-
-  3          12 LOAD_NAME                0 (x)
-             15 LOAD_NAME                1 (y)
-             18 BINARY_ADD          
-             19 STORE_NAME               2 (z)
-
-  4          22 LOAD_NAME                2 (z)
-             25 PRINT_ITEM          
-             26 PRINT_NEWLINE       
-             27 LOAD_CONST               2 (None)
-             30 RETURN_VALUE        
+  1      0 LOAD_CONST          0 (1) # value stack 에 1 push (function stack 과 다른 addtional stack)
+         3 STORE_NAME          0 (x)
+  2      6 LOAD_CONST          1 (2)
+         9 STORE_NAME          1 (y)
+  3     12 LOAD_NAME           0 (x)
+        15 LOAD_NAME           1 (y)
+        18 BINARY_ADD          
+        19 STORE_NAME          2 (z)
+  4     22 LOAD_NAME           2 (z)
+        25 PRINT_ITEM          
+        26 PRINT_NEWLINE       
+        27 LOAD_CONST          2 (None)
+       30 RETURN_VALUE        
 ```
 바이트 수는 11개 인데 바이트 코드는 13개? 바이트 코드 포맷이 압축되었기 때문.
 
@@ -53,7 +50,8 @@ Modules/ # 모듈 (C 구현)
 ```
 세번째 컬럼 숫자는? Lib/dis.py 참고
 
-(byteplay)[https://code.google.com/p/byteplay/] 모듈 추천.
+[byteplay](https://code.google.com/p/byteplay/) 모듈 추천.
+
 
 
 

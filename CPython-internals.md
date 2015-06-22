@@ -23,6 +23,7 @@ Modules/ # 모듈 (C 구현)
 >>> [ord(byte) for byte in c.co_code] # ascii 코드로 변환
 [101, 0, 0, 106, 1, 0, 1, 100, 0, 0, 83]
 ```
+바이트 수는 11개 인데 바이트 코드는 13개? 바이트 코드 포맷이 압축되었기 때문.
 ```
 ~/test [ python2.7 -m dis test.py  
 # 줄     # 줄에 포함된 바이트 코드   
@@ -50,7 +51,8 @@ Modules/ # 모듈 (C 구현)
         27 LOAD_CONST          2 (None)
         30 RETURN_VALUE        
 ```
-바이트 수는 11개 인데 바이트 코드는 13개? 바이트 코드 포맷이 압축되었기 때문.
+LOAD_xx : value stack 에 object push
+STORE_xx : value stack 의 top 을 저장
 
 ```
 # opcode.h
@@ -61,6 +63,14 @@ Modules/ # 모듈 (C 구현)
 세번째 컬럼 숫자는? Lib/dis.py 참고
 
 [byteplay](https://code.google.com/p/byteplay/) 모듈 추천.
+
+```
+# Python/ceval.c
+PyObject *
+PyEval_EvalFrameEx(PyFrameObject *f, int throwflag)
+{
+    register PyObject **stack_pointer;  /* Next free slot in value stack */
+```
 
 
 

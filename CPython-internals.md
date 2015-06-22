@@ -25,20 +25,30 @@ Modules/ # 모듈 (C 구현)
 ```
 ```
 ~/test [ python2.7 -m dis test.py  
-# 줄        # 줄에 포함된 바이트 코드                                                                ] 
-  1      0 LOAD_CONST          0 (1) # value stack 에 1 push (function stack 과 다른 addtional stack)
+# 줄     # 줄에 포함된 바이트 코드   
+# value stack 에 object 1 를 push (function stack 과 다른 addtional stack)                                                             ] 
+  1      0 LOAD_CONST          0 (1) 
+# value stack top 에서 값을 꺼내서 x 메모리 위치에 넣음
          3 STORE_NAME          0 (x)
   2      6 LOAD_CONST          1 (2)
          9 STORE_NAME          1 (y)
+# x 가 가르키는 object 를 읽어서 value stack 에 push.
+# 실제로는 value stack 에서 object 를 referencing 함.
+# object 1 의 refcount 1 증가.
   3     12 LOAD_NAME           0 (x)
         15 LOAD_NAME           1 (y)
-        18 BINARY_ADD          
+# binary operation 은 value stack 에서 두개를 꺼내서,
+# 연산후 결과를 저장함.
+        18 BINARY_ADD     
+# object 3 을 z 에 저장.     
         19 STORE_NAME          2 (z)
+# value stack 에 3을 넣고,
   4     22 LOAD_NAME           2 (z)
+# top 값을 출력한다.
         25 PRINT_ITEM          
         26 PRINT_NEWLINE       
         27 LOAD_CONST          2 (None)
-       30 RETURN_VALUE        
+        30 RETURN_VALUE        
 ```
 바이트 수는 11개 인데 바이트 코드는 13개? 바이트 코드 포맷이 압축되었기 때문.
 

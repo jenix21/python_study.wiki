@@ -72,11 +72,4 @@ PyEval_EvalFrameEx(PyFrameObject *f, int throwflag)
     register PyObject **stack_pointer;  /* Next free slot in value stack */
 ```
 
-
-
-
-
-
-
-
-
+### Frames, function calls, and scope - Lecture 3

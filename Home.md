@@ -15,6 +15,7 @@ $ pyenv install 3.4.3
 $ pyenv global 3.4.3
 ```
 
+[Pyregex](http://www.pyregex.com/)
 
 [Macros in Python](https://github.com/lihaoyi/macropy): quasiquotes, case classes, LINQ and more!
 

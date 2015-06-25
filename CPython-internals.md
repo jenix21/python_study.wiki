@@ -1,3 +1,5 @@
+[CPython internals: A ten-hour codewalk through the Python interpreter source code](http://pgbovine.net/cpython-internals.htm)
+
 ### Interpreter and source code overview - Lecture 1 
 * 바이트 코드로 컴파일한 다음, 바이트 코드를 인터프리터가 해석함.
 * 컴파일 과정이 보이지 않을 뿐 존재함.

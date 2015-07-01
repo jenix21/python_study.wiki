@@ -17,6 +17,7 @@ Modules/ # 모듈 (C 구현)
 
 ```
 # 실제 파일 이름, 로그나 디버깅시 출력하는 파일명, 명령어
+# 첫번째 파라미터 잘못됨 (2강에서 정정함, 파일 내용을 넘겨야함;)
 >>> c = compile('test.py', 'test.py', 'exec')
 >>> c # 코드 객체
 <code object <module> at 0x10e72e330, file "test.py", line 1>

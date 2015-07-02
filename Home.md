@@ -17,8 +17,10 @@ $ pyenv global 3.4.3
 
 [Pyregex](http://www.pyregex.com/)
 
-[Macros in Python](https://github.com/lihaoyi/macropy): quasiquotes, case classes, LINQ and more!
-
 [PyFormat](http://pyformat.info/)
+
+[Argparse Cookbook](https://mkaz.com/2014/07/26/python-argparse-cookbook/)
+
+[Macros in Python](https://github.com/lihaoyi/macropy): quasiquotes, case classes, LINQ and more!
 
 [Let’s Build A Simple Interpreter. Part 1.](http://ruslanspivak.com/lsbasi-part1/)

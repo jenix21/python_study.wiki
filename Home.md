@@ -19,6 +19,8 @@ $ pyenv global 3.4.3
 
 [PyFormat](http://pyformat.info/)
 
+[The Python I Would Like To See](http://lucumr.pocoo.org/2014/8/16/the-python-i-would-like-to-see/)
+
 [Argparse Cookbook](https://mkaz.com/2014/07/26/python-argparse-cookbook/)
 
 [Macros in Python](https://github.com/lihaoyi/macropy): quasiquotes, case classes, LINQ and more!

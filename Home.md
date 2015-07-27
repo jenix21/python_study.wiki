@@ -26,3 +26,7 @@ $ pyenv global 3.4.3
 [Macros in Python](https://github.com/lihaoyi/macropy): quasiquotes, case classes, LINQ and more!
 
 [Let’s Build A Simple Interpreter. Part 1.](http://ruslanspivak.com/lsbasi-part1/)
+
+[Plate spinning: modern concurrency in Python](https://speakerdeck.com/ramalho/plate-spinning-modern-concurrency-in-python)
+
+[seaborn](http://stanford.edu/~mwaskom/software/seaborn/index.html#)

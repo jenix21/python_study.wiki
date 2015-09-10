@@ -32,3 +32,11 @@ $ pyenv global 3.4.3
 [Plate spinning: modern concurrency in Python](https://speakerdeck.com/ramalho/plate-spinning-modern-concurrency-in-python)
 
 [seaborn](http://stanford.edu/~mwaskom/software/seaborn/index.html#)
+
+* [Functional Programming in Python](https://www.youtube.com/watch?v=goypZR_lQ7I&list=PLHO1zGieXehCIHU87fNpMWgB2s53IdYk2), youtube
+
+* [Dustin’s awesome monad tutorial for humans, in Python](http://www.dustingetz.com/2012/04/07/dustins-awesome-monad-tutorial-for-humans-in-python.html)
+
+* [How Do Python Coroutines Work?](http://confreaks.tv/videos/osbridge2015-how-do-python-coroutines-work)
+
+[typehint](https://github.com/ambv/typehinting/issues/11#issuecomment-138133867)

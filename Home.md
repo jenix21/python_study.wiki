@@ -19,6 +19,8 @@ $ pyenv global 3.4.3
 
 [PyFormat](http://pyformat.info/)
 
+[Deep Dive Into Python's VM: Story of LOAD_CONST Bug](https://doar-e.github.io/blog/2014/04/17/deep-dive-into-pythons-vm-story-of-load_const-bug/) *
+
 [The Python I Would Like To See](http://lucumr.pocoo.org/2014/8/16/the-python-i-would-like-to-see/)
 
 [Argparse Cookbook](https://mkaz.com/2014/07/26/python-argparse-cookbook/)

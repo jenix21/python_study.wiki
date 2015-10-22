@@ -1,0 +1,1 @@
+http://eli.thegreenplace.net/tag/python-internals

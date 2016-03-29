@@ -21,6 +21,8 @@ $ pyenv global 3.4.3
 
 [Let’s Build A Simple Interpreter. Part 1.](http://ruslanspivak.com/lsbasi-part1/)
 
+[Understanding CPython by Patching – part 1](https://orenmn.wordpress.com/2015/12/25/understanding-cpython-by-patching-part-1/?utm_content=buffer0e40f&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
+
 [Plate spinning: modern concurrency in Python](https://speakerdeck.com/ramalho/plate-spinning-modern-concurrency-in-python)
 
 [Python with Context Managers](http://jeffknupp.com/blog/2016/03/07/python-with-context-managers/?utm_content=buffer793e6&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
